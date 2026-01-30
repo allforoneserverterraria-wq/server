@@ -1,0 +1,12 @@
+{
+    "name": "Terraria Server AutoStart",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python"
+            ]
+        }
+    },
+    // Este comando se ejecuta CADA VEZ que el Codespace se inicia
+    "postStartCommand": "chmod +x iniciar.sh && ./iniciar.sh"
+}
